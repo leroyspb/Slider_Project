@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wdth,wght@0,6..12,100.1,200..1000;1,6..12,100.1,200..1000&family=Yeseva+One&display=swap"
+        rel="stylesheet">
+    <title>Строительная компания ШикБлескСтрой</title>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="slider-container">
+
+
+        <!-- Левая часть - детали проекта -->
+            <div class="project-details">
+                <div>
+                    <div class="headline">
+                        <div class="headline__info">
+                            <p class="headline__main-title">COMPLETED PROJECTS</p>
+                        </div>
+                        <div class="main-title">
+                            <hr>
+                        </div>
+                    </div>
+
+
+        <!-- Заголовок и описание -->
+                    <p class="description">
+                        Only a small part of the work performed by our company is presented on the site. For 14 years on
+                        in the
+                        construction market we have made happy more than 1000 families.
+                    </p>
+                </div>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <div class="detail-title">CITY:</div>
+                        <div class="detail-value" id="project-city">Rostov-on-Don<br>LCD admiral
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-title">APARTMENT AREA:</div>
+                        <div class="detail-value" id="project-area">93 m2</div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="detail-title">REPAIR TIME:</div>
+                        <div class="detail-value" id="project-time">3 months</div>
+                    </div>
+
+                    <div class="detail-item">
+                        <div class="detail-title">REPAIR COST:</div>
+                        <div class="detail-value highlight" id="project-cost">Upon request</div>
+                    </div>
+                </div>
+
+
+        <!-- Стрелки навигации -->
+                <div class="slider-controls">
+                    <button class="slider-arrow prev">←</button>
+                    <div class="dots-container" id="dots-container">
+
+        <!-- Точки навигации -->
+                    </div>
+                    <button class="slider-arrow next">→</button>
+                </div>
+            </div>
+
+
+        <!-- Правая часть - изображения и ссылки на проекты -->
+            <div class="image-container">
+                <div class="image-with-nav">
+
+        <!-- Навигация по проектам над слайдером -->
+                    <div class="projects-navigation" id="projects-navigation">
+                        <button class="project-nav-item active" data-index="0">
+                            ROSTOV-ON-DON, ADMIRAL
+                        </button>
+                        <button class="project-nav-item" data-index="1">
+                            SOCHI THIEVES
+                        </button>
+                        <button class="project-nav-item" data-index="2">
+                            ROSTOV-ON-DON PATRIOTIC
+                        </button>
+                    </div>
+
+        <!-- Слайдер -->
+                    <img src="img/Rostov-on-Don, Admiral.jpg"
+                        alt="Проект ROSTOV-ON-DON, ADMIRAL" class="main-image" id="main-image">
+                </div>
+            </div>
+        </div>
+        <script src="index.js"></script>
+</body>
+</html>
